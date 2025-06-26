@@ -1,0 +1,13 @@
+a) Utilizamos git remote add origin para poner un link,osea hacia donde quiero que se suba/valla el
+archivo, si no lo utilizamos no le estamos diciendo a donde se tiene que subir el archivo 
+
+b)La diferencia entre git add y git push es que con git add elegis el archivo que vas a subir, y
+git push es para ejecutar para que el archivo se guarde y se suba a git hub
+
+c)Los archivos pueden tener 3 colores, rojo (cuando el archivo no se sube o no se subio) gris 
+(cuando esta en el proceso de subirse) y verde (que es cuando finalmente se sube el archivo)
+
+e)Con el comando que volvemos una carpeta hacia atras es con el "cd .."
+
+d)La diferencia es que con rmdir es para borrar las carpetas completas y rm -r es para borrar
+carpetas vacias 
